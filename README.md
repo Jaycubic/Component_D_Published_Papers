@@ -53,7 +53,7 @@ Papers were found via targeted searches using combinations of machine-learning, 
 - `Component_D_Week3_Paper_Register_v2.xlsx` — the full 55-paper register under codebook v2 (`doi`, `winner_tie`, `gap_metric`, `protocol_k`, `ci_individual`, `test_comparison`, `claim_strength`, `search_*`; numeric columns hold a number or `NR`). It holds the 40 Week 2 papers recoded (the 21 blank runner-ups resolved from full-text tables, three remain `NR`: papers 7, 35, 37; `n_classifiers_total` is an integer) plus **15 new 2023–2025 papers (ids 43–57)** found with a Europe PMC search on 2026-11-28 (Group 3 covers 2019–2022). Other sheets: Rejection Tally, **Changes vs Week 2**, **Search Log**, and **Rules I Guessed At**.
 - `Component_D_Week3_Search_Candidates.csv` — all 396 candidates the new search returned and what happened to each.
 - `Component_D_Week3_10_Paper_Calibration_v2.xlsx` — the ten calibration papers recoded under v2 as a separate file.
-- `tools/` — the scripts that build the Week 3 workbooks (see below).
+- `tools/` — the scripts used to produce the Week 3 workbooks and the search.
 
 ### Codebook v2 columns (Week 3 register)
 
