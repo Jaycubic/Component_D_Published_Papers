@@ -40,7 +40,8 @@ Papers were found via targeted searches (PubMed and related sources) using combi
 
 ### Week 3 deliverables (codebook v2)
 
-- `Component_D_Week3_Paper_Register_v2.xlsx` — the 40 Week 2 papers recoded to codebook v2 (`doi`, `winner_tie`, `gap_metric`, `protocol_k`, `ci_individual`, `test_comparison`, `claim_strength`, `search_*`; numeric columns hold a number or `NR`). The 21 blank runner-up scores were resolved from full-text tables (three remain `NR`: papers 7, 35, 37), `n_classifiers_total` is now an integer, and a **Changes vs Week 2** sheet lists every value that moved. The 15 new 2023–2026 papers are not yet in this file.
+- `Component_D_Week3_Paper_Register_v2.xlsx` — the full 55-paper register under codebook v2 (`doi`, `winner_tie`, `gap_metric`, `protocol_k`, `ci_individual`, `test_comparison`, `claim_strength`, `search_*`; numeric columns hold a number or `NR`). It holds the 40 Week 2 papers recoded (the 21 blank runner-ups resolved from full-text tables, three remain `NR`: papers 7, 35, 37; `n_classifiers_total` is an integer) plus **15 new 2023–2025 papers (ids 43–57)** found with a Europe PMC search on 2026-11-28 (Group 3 covers 2019–2022). Other sheets: Rejection Tally, **Changes vs Week 2**, **Search Log**, and **Rules I Guessed At**.
+- `Component_D_Week3_Search_Candidates.csv` — all 396 candidates the new search returned and what happened to each.
 - `Component_D_Week3_10_Paper_Calibration_v2.xlsx` — the ten calibration papers recoded under v2 as a separate file.
 - `tools/` — the scripts that build both workbooks from the Week 2 file plus the verified corrections.
 
@@ -58,4 +59,4 @@ A few columns required a consistent rule rather than a single "correct" answer:
 
 The Week 1 source workbook contains 20 paper rows. Its supplied rejection tally says 7 accepted, which does not reconcile with those 20 rows; this discrepancy is recorded in the Week 2 workbook rather than silently reconciled. The Week 2 register contains 40 rows (18 retained Week 1 entries plus 22 additions). Two Week 1 entries were not carried forward: an arXiv preprint and a record whose traditional-model comparison used a separate cohort rather than a like-for-like comparison.
 
-Contributor names are on the Week 3 workbook covers. Group 7/Group 3's independent coding was not supplied, so no inter-group agreement statistic is reported. Still open: supplement classifier counts are unverified; the search query and date are not recorded for the 22 papers added in Week 2; full text was not retrieved for papers 4, 19 and 20; and papers 25, 39 and 42 carry values flagged for re-verification in the register notes.
+Contributor names are on the Week 3 workbook covers. Group 7/Group 3's independent coding was not supplied, so no inter-group agreement statistic is reported. Still open: supplement classifier counts are unverified; the search query and date are not recorded for the 22 papers added in Week 2 (and the date for papers 1–20); full text was not retrieved for papers 4, 19 and 20; papers 25, 39 and 42 carry values flagged for re-verification in the register notes; and duplicates against Group 3's DOIs have not yet been removed.
