@@ -74,20 +74,6 @@ Papers were found via targeted searches using combinations of machine-learning, 
 
 Numeric columns hold a number or `NR`, never words or units.
 
-### Rebuilding the Week 3 files
-
-The scripts need Python 3 with `openpyxl`. From the repository root:
-
-```
-python tools/build_week3_register.py        # recode the 40 Week 2 papers to v2
-python tools/search_candidates.py cands.json  # Europe PMC search for 2023-2026 papers
-python tools/fetch_fulltext.py ft PMC...     # download open-access full text for chosen candidates
-python tools/add_new_papers.py cands.json shortlist.json meta15.json   # add ids 43-57, search log, tally
-python tools/build_week3_calibration.py      # ten-paper calibration file
-```
-
-`add_new_papers.py` holds the hand-verified coding for the 15 new papers; `shortlist.json` and `meta15.json` are intermediate files produced while screening (not committed).
-
 ## A note on judgment calls
 
 A few columns required a consistent rule rather than a single "correct" answer:
