@@ -19,13 +19,23 @@ A paper only made it into the register if **all** of the following held:
 5. **Sample size reported** somewhere in the paper.
 6. **Published in English, 2019 or later**, in a peer-reviewed venue (preprints were excluded even when otherwise strong candidates).
 
-Papers were found via targeted searches (PubMed and related sources) using combinations of machine-learning, prediction, and comparison terms ("outperformed," "best performing," "highest AUC").
+Papers were found via targeted searches using combinations of machine-learning, prediction, and comparison terms ("outperformed," "best performing," "highest AUC"). Weeks 1–2 used PubMed and Europe PMC; the Week 3 additions (2023–2025) came from three scripted Europe PMC queries run on 2026-11-28, restricted to open-access journal articles so every result table could be read. The exact queries are in the workbook's **Search Log** sheet and in `tools/search_candidates.py`.
+
+## Current state at a glance
+
+| Item | Value |
+|---|---|
+| Papers in the register | **55** (ids 1–5, 7–10, 12–42 from Weeks 1–2; 43–57 new in Week 3) |
+| Coding scheme | Codebook v2 (Week 3) |
+| Main file | `Component_D_Week3_Paper_Register_v2.xlsx` |
+| Calibration file | `Component_D_Week3_10_Paper_Calibration_v2.xlsx` |
+| Blank runner-up scores | none — three are `NR` (papers 7, 35, 37) |
 
 ## File contents
 
 ### Week 1 source workbook
 
-`Component D_Papers.xlsx` — the supplied Week 1 workbook, with three sheets:
+`Component D_Papers.xlsx` — the supplied Week 1 workbook (since removed from the repository; 18 of its rows live on in the Week 2 and Week 3 registers), with three sheets:
 
 | Sheet | Contents |
 |---|---|
@@ -43,20 +53,53 @@ Papers were found via targeted searches (PubMed and related sources) using combi
 - `Component_D_Week3_Paper_Register_v2.xlsx` — the full 55-paper register under codebook v2 (`doi`, `winner_tie`, `gap_metric`, `protocol_k`, `ci_individual`, `test_comparison`, `claim_strength`, `search_*`; numeric columns hold a number or `NR`). It holds the 40 Week 2 papers recoded (the 21 blank runner-ups resolved from full-text tables, three remain `NR`: papers 7, 35, 37; `n_classifiers_total` is an integer) plus **15 new 2023–2025 papers (ids 43–57)** found with a Europe PMC search on 2026-11-28 (Group 3 covers 2019–2022). Other sheets: Rejection Tally, **Changes vs Week 2**, **Search Log**, and **Rules I Guessed At**.
 - `Component_D_Week3_Search_Candidates.csv` — all 396 candidates the new search returned and what happened to each.
 - `Component_D_Week3_10_Paper_Calibration_v2.xlsx` — the ten calibration papers recoded under v2 as a separate file.
-- `tools/` — the scripts that build both workbooks from the Week 2 file plus the verified corrections.
+- `tools/` — the scripts that build the Week 3 workbooks (see below).
+
+### Codebook v2 columns (Week 3 register)
+
+| Column | Rule |
+|---|---|
+| `paper_id` | Integer; the only identifier |
+| `doi` | A DOI, not a URL |
+| `sample_size`, `n_events` | Rows actually used to train and evaluate the compared models; positive-class count in that data |
+| `prevalence` | `n_events / sample_size` as a proportion to three decimals (stated figure if only that is given) |
+| `n_classifiers`, `n_classifiers_total` | Models in the headline comparison; every classifier evaluated anywhere (integers) |
+| `winner`, `winner_tie` | Model the abstract names as best; `Y` if tied |
+| `gap_metric`, `winner_score`, `runner_up_score` | Metric behind the claim; winner's score; highest competing score on the same metric and table |
+| `protocol`, `protocol_k` | holdout / kfold / external / other; k, or the test fraction for holdout |
+| `ci_individual`, `test_comparison` | Interval on individual scores; test or interval on the winner–runner-up difference |
+| `claim_strength` | strong / hedged / negative |
+| `search_db`, `search_query`, `search_date` | Where, how and when the paper was found |
+| `notes` | The only free-text column |
+
+Numeric columns hold a number or `NR`, never words or units.
+
+### Rebuilding the Week 3 files
+
+The scripts need Python 3 with `openpyxl`. From the repository root:
+
+```
+python tools/build_week3_register.py        # recode the 40 Week 2 papers to v2
+python tools/search_candidates.py cands.json  # Europe PMC search for 2023-2026 papers
+python tools/fetch_fulltext.py ft PMC...     # download open-access full text for chosen candidates
+python tools/add_new_papers.py cands.json shortlist.json meta15.json   # add ids 43-57, search log, tally
+python tools/build_week3_calibration.py      # ten-paper calibration file
+```
+
+`add_new_papers.py` holds the hand-verified coding for the 15 new papers; `shortlist.json` and `meta15.json` are intermediate files produced while screening (not committed).
 
 ## A note on judgment calls
 
 A few columns required a consistent rule rather than a single "correct" answer:
 
 - **`winner` / `winner_score`** always reflects the paper's *own stated conclusion*, even on the handful of occasions where a different model scored marginally higher in the results table. The point of this register is to capture what was *claimed*, not to re-referee the paper.
-- **`runner_up_score`** is left blank (never guessed) when it could not be recovered from accessible text — this is itself a data point worth tracking, not a gap to paper over.
+- **`runner_up_score`** is `NR` (never guessed, never left blank) when no same-metric second score is reported — this is itself a data point worth tracking. Where the declared winner is numerically below another model (papers 13, 28, 40) the cell holds the higher score, so the gap is negative.
 - **`prevalence`** distinguishes cases where the value is genuinely unreported from cases where it describes pre-resampling data (e.g. before SMOTE) and so doesn't reflect what the models were actually trained and evaluated on.
 - **Week 2 fields:** `n_classifiers_total` records the reported classifier count, including supplementary material when verified; counts that have not been independently checked against supplements are flagged in the workbook. `gap_metric` identifies the metric used for the winner/runner-up comparison. Runner-up values that could not be recovered are left blank rather than estimated.
 - The Week 2 register flags source discrepancies and ambiguous coding decisions in its notes. In particular, it distinguishes a paper's declared winner from the numerically highest score when they differ.
 
 ## Status
 
-The Week 1 source workbook contains 20 paper rows. Its supplied rejection tally says 7 accepted, which does not reconcile with those 20 rows; this discrepancy is recorded in the Week 2 workbook rather than silently reconciled. The Week 2 register contains 40 rows (18 retained Week 1 entries plus 22 additions). Two Week 1 entries were not carried forward: an arXiv preprint and a record whose traditional-model comparison used a separate cohort rather than a like-for-like comparison.
+The Week 1 source workbook contained 20 paper rows (it was superseded and is no longer in the repository). Its supplied rejection tally said 7 accepted, which did not reconcile with those 20 rows; this discrepancy is recorded in the Week 2 workbook rather than silently reconciled. The Week 2 register contains 40 rows (18 retained Week 1 entries plus 22 additions); two Week 1 entries were not carried forward: an arXiv preprint and a record whose traditional-model comparison used a separate cohort. The Week 3 register extends this to 55 rows.
 
 Contributor names are on the Week 3 workbook covers. Group 7/Group 3's independent coding was not supplied, so no inter-group agreement statistic is reported. Still open: supplement classifier counts are unverified; the search query and date are not recorded for the 22 papers added in Week 2 (and the date for papers 1–20); full text was not retrieved for papers 4, 19 and 20; papers 25, 39 and 42 carry values flagged for re-verification in the register notes; and duplicates against Group 3's DOIs have not yet been removed.
