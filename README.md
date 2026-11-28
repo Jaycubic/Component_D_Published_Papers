@@ -2,6 +2,7 @@
 
 **CSIT332 · Principles of Machine Learning · Semester Project**
 **Component D · Group 8**
+**Members:** Sahil (lead), Jofrey, Aashvi
 
 ## What this is
 
@@ -37,6 +38,12 @@ Papers were found via targeted searches (PubMed and related sources) using combi
 - `Component_D_Week2_40_Paper_Register.xlsx` — the extended register with **40 paper rows** and 16 columns. It retains 18 Week 1 entries and adds 22 screened records. The original 14 Week 1 fields are preserved, with `n_classifiers_total` and `gap_metric` added. Supporting sheets include the cover and notes, rejection tally, coding decisions, and source links for the additions.
 - `Component_D_Week2_10_Paper_Calibration.xlsx` — a separate coding file for the ten references assigned in `10Papers.docx`. Its coding sheet uses exactly the 14 Week 1 columns.
 
+### Week 3 deliverables (codebook v2)
+
+- `Component_D_Week3_Paper_Register_v2.xlsx` — the 40 Week 2 papers recoded to codebook v2 (`doi`, `winner_tie`, `gap_metric`, `protocol_k`, `ci_individual`, `test_comparison`, `claim_strength`, `search_*`; numeric columns hold a number or `NR`). The 21 blank runner-up scores were resolved from full-text tables (three remain `NR`: papers 7, 35, 37), `n_classifiers_total` is now an integer, and a **Changes vs Week 2** sheet lists every value that moved. The 15 new 2023–2026 papers are not yet in this file.
+- `Component_D_Week3_10_Paper_Calibration_v2.xlsx` — the ten calibration papers recoded under v2 as a separate file.
+- `tools/` — the scripts that build both workbooks from the Week 2 file plus the verified corrections.
+
 ## A note on judgment calls
 
 A few columns required a consistent rule rather than a single "correct" answer:
@@ -51,4 +58,4 @@ A few columns required a consistent rule rather than a single "correct" answer:
 
 The Week 1 source workbook contains 20 paper rows. Its supplied rejection tally says 7 accepted, which does not reconcile with those 20 rows; this discrepancy is recorded in the Week 2 workbook rather than silently reconciled. The Week 2 register contains 40 rows (18 retained Week 1 entries plus 22 additions). Two Week 1 entries were not carried forward: an arXiv preprint and a record whose traditional-model comparison used a separate cohort rather than a like-for-like comparison.
 
-The contributor names were not present in the supplied source files and must be added to the workbook cover before submission. Group 7's independent coding was not supplied, so no inter-group agreement statistic is reported. Some runner-up scores and supplement classifier counts still require source-level verification; these are flagged in the register and should be checked before downstream analysis.
+Contributor names are on the Week 3 workbook covers. Group 7/Group 3's independent coding was not supplied, so no inter-group agreement statistic is reported. Still open: supplement classifier counts are unverified; the search query and date are not recorded for the 22 papers added in Week 2; full text was not retrieved for papers 4, 19 and 20; and papers 25, 39 and 42 carry values flagged for re-verification in the register notes.
