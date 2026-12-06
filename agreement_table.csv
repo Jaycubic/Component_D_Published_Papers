@@ -1,0 +1,17 @@
+﻿field,agreed_before_of_10,agreed_after_of_10,kappa_before,kappa_after,how_compared
+sample_size,9,10,,,
+n_events,7,8,,,
+prevalence,6,7,,,
+n_classifiers,9,9,,,
+winner,8,9,,,Week 2: same set of model families; v2: same first-listed model
+winner_score,8,10,,,within 0.005 and same metric
+runner_up_score,5,5,,,within 0.005 and same metric
+gap_metric,,10,,,new in v2; AUC spellings normalised
+protocol,6,7,,,"Week 2: the protocol listed first (no rule said which counts; if any protocol mentioned counts, 9 of 10 agree); v2: same category"
+protocol_k,,7,,,new in v2
+test_reported -> test_comparison,9,,0.78,,"Week 2 field (CI or test, undefined)"
+claim_in_abstract -> claim_strength,10,,n/a,,always Yes: carries no information
+winner_tie,,8,,0.41,new in v2
+ci_individual,,8,,0.55,new in v2
+test_comparison,,9,,0.62,new in v2
+claim_strength,,10,,1.0,3 categories; kappa over strong/hedged/negative

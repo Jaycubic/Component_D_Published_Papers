@@ -4,6 +4,30 @@
 **Component D · Group 8**
 **Members:** Sahil (lead), Jofrey, Aashvi
 
+## Step 4 (final step): merged corpus, agreement and descriptives
+
+**Group 8** (Sahil, Jofrey, Aashvi), joint with Group 3. Full write-up: [`Step4_Component_D_Results.md`](Step4_Component_D_Results.md).
+
+| File | Contents |
+|---|---|
+| `audit_merged.csv` / `audit_merged.xlsx` | The 107 unique papers (55 + 55 − 3 overlaps by DOI), cleaned for Component C; adds `year`, `observed_gap`, and the source group and original ids |
+| `cleaning_log.csv` | Every value changed by the cleaning: from what, to what, why |
+| `overlap_comparison.csv` | The three papers both groups coded: field-by-field differences and the agreed final value |
+| `agreement_table.csv`, `agreement_detail.csv` | Ten calibration papers, Group 3 vs Group 8, before and after codebook v2 (counts and Cohen's kappa) |
+| `descriptive_stats.csv`, `fig_sample_size_gap.png`, `fig_design_by_period.png` | Descriptive statistics on the 107 papers, 2019–2022 vs 2023–2026 |
+| `data/group3/` | Group 3's 55-paper table and its two calibration files (inputs, as supplied) |
+
+Run from a fresh clone (Python 3.12):
+
+```
+pip install -r requirements.txt
+python tools/build_audit_merged.py
+python tools/agreement_analysis.py
+python tools/descriptive_stats.py
+```
+
+The earlier sections below describe Weeks 1–3.
+
 ## What this is
 
 This repository contains the Component D literature register for a project studying how often published claims that one classifier "wins" are backed by enough data to be trustworthy. The register captures study sample size, the number of classifiers compared, the reported gap between the winner and runner-up, and whether a significance test was used.
@@ -88,4 +112,4 @@ A few columns required a consistent rule rather than a single "correct" answer:
 
 The Week 1 source workbook contained 20 paper rows (it was superseded and is no longer in the repository). Its supplied rejection tally said 7 accepted, which did not reconcile with those 20 rows; this discrepancy is recorded in the Week 2 workbook rather than silently reconciled. The Week 2 register contains 40 rows (18 retained Week 1 entries plus 22 additions); two Week 1 entries were not carried forward: an arXiv preprint and a record whose traditional-model comparison used a separate cohort. The Week 3 register extends this to 55 rows.
 
-Contributor names are on the Week 3 workbook covers. Group 7/Group 3's independent coding was not supplied, so no inter-group agreement statistic is reported. Still open: supplement classifier counts are unverified; the search query and date are not recorded for the 22 papers added in Week 2 (and the date for papers 1–20); full text was not retrieved for papers 4, 19 and 20; papers 25, 39 and 42 carry values flagged for re-verification in the register notes; and duplicates against Group 3's DOIs have not yet been removed.
+Contributor names are on the Week 3 workbook covers. In Step 4 Group 3's tables were merged with ours and duplicates were removed by DOI (see the top of this file). Still open: supplement classifier counts are unverified; the search query and date are not recorded for the 22 papers added in Week 2 (and the date for papers 1–20); full text was not retrieved for papers 4, 19 and 20; and papers 25, 39 and 42 carry values flagged for re-verification in the register notes.

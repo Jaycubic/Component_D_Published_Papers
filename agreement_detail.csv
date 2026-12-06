@@ -1,0 +1,251 @@
+﻿field,stage,calibration_paper,group3_normalised,group8_normalised,result
+sample_size,before,1,354,354,agree
+sample_size,before,2,768,768,agree
+sample_size,before,3,4743,4743,agree
+sample_size,before,4,768,768,agree
+sample_size,before,5,520,520,agree
+sample_size,before,6,5670,5613,differ
+sample_size,before,7,1313,1313,agree
+sample_size,before,8,1190,1190,agree
+sample_size,before,9,9512,9512,agree
+sample_size,before,10,5264,5264,agree
+sample_size,after,1,354,354,agree
+sample_size,after,2,768,768,agree
+sample_size,after,3,4743,4743,agree
+sample_size,after,4,768,768,agree
+sample_size,after,5,520,520,agree
+sample_size,after,6,5613,5613,agree
+sample_size,after,7,1313,1313,agree
+sample_size,after,8,1190,1190,agree
+sample_size,after,9,9512,9512,agree
+sample_size,after,10,5264,5264,agree
+n_events,before,1,101,101,agree
+n_events,before,2,NR,268,differ
+n_events,before,3,3150,3150,agree
+n_events,before,4,NR,268,differ
+n_events,before,5,320,320,agree
+n_events,before,6,967,967,agree
+n_events,before,7,501,501,agree
+n_events,before,8,629,NR,differ
+n_events,before,9,1863,1863,agree
+n_events,before,10,141,141,agree
+n_events,after,1,101,101,agree
+n_events,after,2,NR,268,differ
+n_events,after,3,3150,3150,agree
+n_events,after,4,268,268,agree
+n_events,after,5,320,320,agree
+n_events,after,6,NR,967,differ
+n_events,after,7,501,501,agree
+n_events,after,8,NR,NR,agree
+n_events,after,9,NR,NR,agree
+n_events,after,10,141,141,agree
+prevalence,before,1,0.285,0.285,agree
+prevalence,before,2,NR,0.349,differ
+prevalence,before,3,0.664,0.664,agree
+prevalence,before,4,NR,0.349,differ
+prevalence,before,5,0.615,0.6154,agree
+prevalence,before,6,0.171,0.1723,agree
+prevalence,before,7,0.382,0.3816,agree
+prevalence,before,8,0.5286,NR,differ
+prevalence,before,9,0.176,0.18,differ
+prevalence,before,10,0.0268,0.0268,agree
+prevalence,after,1,0.285,0.285,agree
+prevalence,after,2,NR,0.349,differ
+prevalence,after,3,0.664,0.664,agree
+prevalence,after,4,0.349,0.349,agree
+prevalence,after,5,0.615,0.615,agree
+prevalence,after,6,NR,0.172,differ
+prevalence,after,7,0.382,0.382,agree
+prevalence,after,8,NR,NR,agree
+prevalence,after,9,NR,0.18,differ
+prevalence,after,10,0.027,0.027,agree
+n_classifiers,before,1,5,5,agree
+n_classifiers,before,2,7,7,agree
+n_classifiers,before,3,4,4,agree
+n_classifiers,before,4,9,9,agree
+n_classifiers,before,5,4,4,agree
+n_classifiers,before,6,3,3,agree
+n_classifiers,before,7,4,4,agree
+n_classifiers,before,8,15,15,agree
+n_classifiers,before,9,3,4,differ
+n_classifiers,before,10,7,7,agree
+n_classifiers,after,1,5,5,agree
+n_classifiers,after,2,7,7,agree
+n_classifiers,after,3,4,4,agree
+n_classifiers,after,4,9,9,agree
+n_classifiers,after,5,4,4,agree
+n_classifiers,after,6,3,3,agree
+n_classifiers,after,7,4,4,agree
+n_classifiers,after,8,15,15,agree
+n_classifiers,after,9,3,4,differ
+n_classifiers,after,10,7,7,agree
+winner,before,1,"('RF',)","('RF',)",agree
+winner,before,2,"('ADA', 'GB', 'XGB')","('ADA', 'GB', 'XGB')",agree
+winner,before,3,"('RF',)","('RF',)",agree
+winner,before,4,"('RF',)","('RF',)",agree
+winner,before,5,"('XGB',)","('XGB',)",agree
+winner,before,6,"('DNN',)","('DNN',)",agree
+winner,before,7,"('RF',)","('RF',)",agree
+winner,before,8,"('BAG', 'RF')","('BAG',)",differ
+winner,before,9,"('RF', 'SVM')","('LR',)",differ
+winner,before,10,"('RF',)","('RF',)",agree
+winner,after,1,RF,RF,agree
+winner,after,2,XGB,XGB,agree
+winner,after,3,RF,RF,agree
+winner,after,4,RF,RF,agree
+winner,after,5,XGB,XGB,agree
+winner,after,6,DNN,DNN,agree
+winner,after,7,RF,RF,agree
+winner,after,8,RF,BAG,differ
+winner,after,9,RF,RF,agree
+winner,after,10,RF,RF,agree
+winner_score,before,1,"('AUC', 0.94)","('AUC', 0.94)",agree
+winner_score,before,2,"('AUC', 1.0)","('AUC', 1.0)",agree
+winner_score,before,3,"('AUC', 0.9117)","('AUC', 0.9117)",agree
+winner_score,before,4,"('AUC', 0.83)","('AUC', 0.83)",agree
+winner_score,before,5,"('AUC', 0.99)","('AUC', 0.993)",agree
+winner_score,before,6,"('AUC', 0.857)","('AUC', 0.857)",agree
+winner_score,before,7,"('NR', None)","('AUC', 0.78)",differ
+winner_score,before,8,"('AUC', 0.95)","('AUC', 0.95)",agree
+winner_score,before,9,"('NR', None)","('AUC', 0.7)",differ
+winner_score,before,10,"('AUC', 0.9989)","('AUC', 0.9989)",agree
+winner_score,after,1,"('AUC', 0.94)","('AUC', 0.94)",agree
+winner_score,after,2,"('AUC', 1.0)","('AUC', 1.0)",agree
+winner_score,after,3,"('AUC', 0.9117)","('AUC', 0.9117)",agree
+winner_score,after,4,"('AUC', 0.83)","('AUC', 0.83)",agree
+winner_score,after,5,"('AUC', 0.993)","('AUC', 0.993)",agree
+winner_score,after,6,"('AUC', 0.857)","('AUC', 0.857)",agree
+winner_score,after,7,"('AUC', 0.78)","('AUC', 0.78)",agree
+winner_score,after,8,"('AUC', 0.95)","('AUC', 0.95)",agree
+winner_score,after,9,"('AUC', 0.71)","('AUC', 0.71)",agree
+winner_score,after,10,"('AUC', 0.9989)","('AUC', 0.9989)",agree
+runner_up_score,before,1,"('NR', None)","('NR', None)",agree
+runner_up_score,before,2,"('NR', None)","('AUC', 0.9731)",differ
+runner_up_score,before,3,"('AUC', 0.863)","('AUC', 0.86)",agree
+runner_up_score,before,4,"('NR', None)","('NR', None)",agree
+runner_up_score,before,5,"('AUC', 0.98)","('NR', None)",differ
+runner_up_score,before,6,"('AUC', 0.854)","('AUC', 0.854)",agree
+runner_up_score,before,7,"('NR', None)","('AUC', 0.773)",differ
+runner_up_score,before,8,"('AUC', 0.94)","('AUC', 0.92)",differ
+runner_up_score,before,9,"('AUC', 0.66)","('AUC', 0.71)",differ
+runner_up_score,before,10,"('AUC', 0.9985)","('AUC', 0.9985)",agree
+runner_up_score,after,1,"('NR', None)","('AUC', 0.84)",differ
+runner_up_score,after,2,"('NR', None)","('AUC', 0.9731)",differ
+runner_up_score,after,3,"('AUC', 0.863)","('AUC', 0.86)",agree
+runner_up_score,after,4,"('NR', None)","('AUC', 0.8)",differ
+runner_up_score,after,5,"('NR', None)","('NR', None)",agree
+runner_up_score,after,6,"('AUC', 0.854)","('AUC', 0.854)",agree
+runner_up_score,after,7,"('AUC', 0.773)","('AUC', 0.773)",agree
+runner_up_score,after,8,"('AUC', 0.94)","('AUC', 0.92)",differ
+runner_up_score,after,9,"('AUC', 0.7)","('AUC', 0.71)",differ
+runner_up_score,after,10,"('AUC', 0.9985)","('AUC', 0.9985)",agree
+gap_metric,after,1,AUC,AUC,agree
+gap_metric,after,2,AUC,AUC,agree
+gap_metric,after,3,AUC,AUC,agree
+gap_metric,after,4,AUC,AUC,agree
+gap_metric,after,5,AUC,AUC,agree
+gap_metric,after,6,AUC,AUC,agree
+gap_metric,after,7,AUC,AUC,agree
+gap_metric,after,8,AUC,AUC,agree
+gap_metric,after,9,AUC,AUC,agree
+gap_metric,after,10,AUC,AUC,agree
+protocol,before,1,kfold,kfold,agree
+protocol,before,2,holdout,kfold,differ
+protocol,before,3,holdout,kfold,differ
+protocol,before,4,holdout,holdout,agree
+protocol,before,5,NR,holdout,differ
+protocol,before,6,holdout,holdout,agree
+protocol,before,7,holdout,holdout,agree
+protocol,before,8,holdout,kfold,differ
+protocol,before,9,kfold,kfold,agree
+protocol,before,10,kfold,kfold,agree
+protocol (set of protocols mentioned),before,1,frozenset({'kfold'}),frozenset({'kfold'}),agree
+protocol (set of protocols mentioned),before,2,"frozenset({'holdout', 'kfold'})","frozenset({'holdout', 'kfold'})",agree
+protocol (set of protocols mentioned),before,3,"frozenset({'holdout', 'kfold'})","frozenset({'holdout', 'kfold'})",agree
+protocol (set of protocols mentioned),before,4,"frozenset({'holdout', 'kfold'})","frozenset({'holdout', 'kfold'})",agree
+protocol (set of protocols mentioned),before,5,frozenset(),frozenset({'holdout'}),differ
+protocol (set of protocols mentioned),before,6,"frozenset({'holdout', 'kfold'})","frozenset({'holdout', 'kfold'})",agree
+protocol (set of protocols mentioned),before,7,"frozenset({'holdout', 'kfold'})","frozenset({'holdout', 'kfold'})",agree
+protocol (set of protocols mentioned),before,8,"frozenset({'holdout', 'kfold'})","frozenset({'holdout', 'kfold'})",agree
+protocol (set of protocols mentioned),before,9,frozenset({'kfold'}),frozenset({'kfold'}),agree
+protocol (set of protocols mentioned),before,10,frozenset({'kfold'}),frozenset({'kfold'}),agree
+protocol,after,1,kfold,kfold,agree
+protocol,after,2,holdout,kfold,differ
+protocol,after,3,kfold,kfold,agree
+protocol,after,4,other,holdout,differ
+protocol,after,5,holdout,holdout,agree
+protocol,after,6,holdout,holdout,agree
+protocol,after,7,holdout,holdout,agree
+protocol,after,8,holdout,kfold,differ
+protocol,after,9,kfold,kfold,agree
+protocol,after,10,kfold,kfold,agree
+protocol_k,after,1,5,5,agree
+protocol_k,after,2,0.3,5,differ
+protocol_k,after,3,5,5,agree
+protocol_k,after,4,NR,0.2,differ
+protocol_k,after,5,0.25,0.25,agree
+protocol_k,after,6,0.3,0.3,agree
+protocol_k,after,7,0.2,0.2,agree
+protocol_k,after,8,0.2,10,differ
+protocol_k,after,9,10,10,agree
+protocol_k,after,10,10,10,agree
+test_reported,before,1,Y,Y,agree
+test_reported,before,2,N,N,agree
+test_reported,before,3,N,N,agree
+test_reported,before,4,N,N,agree
+test_reported,before,5,Y,Y,agree
+test_reported,before,6,N,N,agree
+test_reported,before,7,Y,Y,agree
+test_reported,before,8,N,N,agree
+test_reported,before,9,Y,N,differ
+test_reported,before,10,N,N,agree
+claim_in_abstract,before,1,Y,Y,agree
+claim_in_abstract,before,2,Y,Y,agree
+claim_in_abstract,before,3,Y,Y,agree
+claim_in_abstract,before,4,Y,Y,agree
+claim_in_abstract,before,5,Y,Y,agree
+claim_in_abstract,before,6,Y,Y,agree
+claim_in_abstract,before,7,Y,Y,agree
+claim_in_abstract,before,8,Y,Y,agree
+claim_in_abstract,before,9,Y,Y,agree
+claim_in_abstract,before,10,Y,Y,agree
+winner_tie,after,1,N,N,agree
+winner_tie,after,2,Y,N,differ
+winner_tie,after,3,N,N,agree
+winner_tie,after,4,N,N,agree
+winner_tie,after,5,N,N,agree
+winner_tie,after,6,N,N,agree
+winner_tie,after,7,N,N,agree
+winner_tie,after,8,Y,N,differ
+winner_tie,after,9,Y,Y,agree
+winner_tie,after,10,N,N,agree
+ci_individual,after,1,Y,Y,agree
+ci_individual,after,2,N,N,agree
+ci_individual,after,3,N,N,agree
+ci_individual,after,4,Y,N,differ
+ci_individual,after,5,N,N,agree
+ci_individual,after,6,N,N,agree
+ci_individual,after,7,Y,N,differ
+ci_individual,after,8,N,N,agree
+ci_individual,after,9,Y,Y,agree
+ci_individual,after,10,N,N,agree
+test_comparison,after,1,Y,Y,agree
+test_comparison,after,2,N,N,agree
+test_comparison,after,3,N,N,agree
+test_comparison,after,4,N,N,agree
+test_comparison,after,5,N,N,agree
+test_comparison,after,6,N,N,agree
+test_comparison,after,7,N,Y,differ
+test_comparison,after,8,N,N,agree
+test_comparison,after,9,N,N,agree
+test_comparison,after,10,N,N,agree
+claim_strength,after,1,strong,strong,agree
+claim_strength,after,2,strong,strong,agree
+claim_strength,after,3,strong,strong,agree
+claim_strength,after,4,strong,strong,agree
+claim_strength,after,5,strong,strong,agree
+claim_strength,after,6,strong,strong,agree
+claim_strength,after,7,strong,strong,agree
+claim_strength,after,8,strong,strong,agree
+claim_strength,after,9,negative,negative,agree
+claim_strength,after,10,strong,strong,agree
