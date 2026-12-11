@@ -13,7 +13,7 @@ from docx.shared import Cm, Pt, RGBColor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = "https://github.com/Jaycubic/Component_D_Published_Papers"
-COMMIT = "4201693"
+COMMIT = "2409b81"
 SHARED = ("Applied studies routinely compare several classifiers on a few hundred samples and name the best one. "
           "This project measures how often such comparisons can be trusted. From real datasets we built a setting in which "
           "the true performance of every classifier is known, drew thousands of small simulated studies from it, and compared "
@@ -324,7 +324,7 @@ p = doc.paragraphs[-1]
 bullet(" ", "Commit hash:")
 r = doc.paragraphs[-1].add_run(COMMIT)
 pass
-bullet(" Python 3.12.7; numpy 1.26.4, scipy 1.16.0, matplotlib 3.9.2, openpyxl 3.1.2 (pinned in requirements.txt).", "Versions:")
+bullet(" Python 3.12.7; numpy 1.26.4, scipy 1.16.0, matplotlib 3.9.2, openpyxl 3.1.2, python-docx 1.2.0 (pinned in requirements.txt).", "Versions:")
 bullet(" pip install -r requirements.txt, then python tools/build_audit_merged.py, python tools/agreement_analysis.py, "
        "python tools/descriptive_stats.py and python tools/agreement_figure.py. All paths are relative to the repository.", "Commands:")
 bullet(" about 7 seconds in total (1.5 + 1.3 + 4.2 seconds, plus the figure script), on a Windows 11 laptop with an Intel Core i7-8650U "

@@ -4,6 +4,16 @@
 **Component D · Group 8**
 **Members:** Sahil (lead), Jofrey, Aashvi
 
+## Final report
+
+**[CSIT332_Report_G8_D.pdf](CSIT332_Report_G8_D.pdf)** ([Word version](CSIT332_Report_G8_D.docx)): *What Published Classifier Comparisons Actually Show: An Audit of 107 Papers*
+
+> **Headline findings (107 papers)**
+> - **65%** evaluate on a single train/test split.
+> - **17%** test or put an interval on the difference between the top two models.
+> - The median AUC lead of the winner is **0.010**; **62%** of 90 AUC papers have a lead below 0.02.
+> - Strong "best model" claims rose from **68%** (2019–2022) to **90%** (2023–2026). Part of this may be a difference between coders; see the report's limitations.
+
 ## Step 4 (final step): merged corpus, agreement and descriptives
 
 **Group 8** (Sahil, Jofrey, Aashvi), joint with Group 3. Full write-up: [`Step4_Component_D_Results.md`](Step4_Component_D_Results.md).
@@ -24,6 +34,8 @@ pip install -r requirements.txt
 python tools/build_audit_merged.py
 python tools/agreement_analysis.py
 python tools/descriptive_stats.py
+python tools/agreement_figure.py
+python tools/build_report.py
 ```
 
 The earlier sections below describe Weeks 1–3.
